@@ -22,7 +22,7 @@ These lists are snapshots from December 27, 2026. Follow each role’s link to c
 
 | Country and focus | Listings |
 |---|---:|
-| US · [H-1B sponsorship and employer history](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions) | 398 |
+| US · [H-1B sponsorship and employer history](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027) | 398 |
 | US · [Finance and accounting with CPA preferred or optional](https://github.com/SawellApp/US-Finance-Accounting-Positions) | 202 |
 | US · [AI model training and inference](https://github.com/SawellApp/US-AI-Model-Training-Inference-Positions) | 400 |
 | US · [Published base pay ranges](https://github.com/SawellApp/US-Base-Salary-Positions) | 281 |
