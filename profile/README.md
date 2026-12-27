@@ -1,6 +1,14 @@
-## Free 2027 internship and new grad lists — updated daily
+# Find your next job with Sawell
 
-Every role comes straight from the employer's own career page, in every field, not only tech. Closed and expired postings come off each day.
+Browse **15 free job lists across five countries**. Open a role to see the job description and check the employer’s requirements.
+
+[Sawell](https://sawell.app/?utm_source=github&utm_medium=org&utm_campaign=org-profile) is an AI job agent that uses your resume to find roles and applies only to jobs you approve.
+
+[Check if a job is still open](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=org&utm_campaign=org-profile) · [iOS](https://apps.apple.com/us/app/sawell/id6466998706) · [Android](https://play.google.com/store/apps/details?id=com.love.aiapply) · [Contact us](mailto:support@sawell.app)
+
+## Internships and new grad jobs
+
+These six lists refresh daily. Each internship repository also links to placements outside summer 2027 when space allows.
 
 | Country | Summer 2027 internships | New grad positions |
 |---|---|---|
@@ -24,6 +32,6 @@ These lists are snapshots from December 27, 2026. Follow each role’s link to c
 | Australia · [Casual jobs and shifts](https://github.com/SawellApp/AU-Casual-Shift-Positions) | 400 |
 | Estonia · [Open positions by city](https://github.com/SawellApp/EE-Open-Positions) | 94 |
 
-🔍 Not sure a posting is real? [Check if a job is still open](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=org&utm_campaign=org-profile) — free, no sign-up.
+---
 
-Built by [Sawell](https://sawell.app/?utm_source=github&utm_medium=org&utm_campaign=org-profile), an AI assistant that finds roles and applies for you. ⭐ Star a list to get new roles in your feed.
+Each repository displays up to 400 roles across its tables. Star a repository to save it, or use Watch to follow updates.
