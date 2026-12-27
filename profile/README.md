@@ -30,7 +30,7 @@ These lists are snapshots from December 27, 2026. Follow each role’s link to c
 | US · [Clinical review and case management](https://github.com/SawellApp/US-Clinical-Review-Case-Management-Positions) | 314 |
 | Canada · [Remote jobs by province](https://github.com/SawellApp/CA-Remote-Positions) | 372 |
 | Australia · [Casual jobs and shifts](https://github.com/SawellApp/AU-Casual-Shift-Positions) | 400 |
-| 🇪🇪 Estonia · [EE-Open-Positions](https://github.com/SawellApp/EE-Open-Positions) | 94 |
+| 🇪🇪 Estonia · [Estonia-Open-Positions](https://github.com/SawellApp/Estonia-Open-Positions) | 94 |
 
 ---
 
