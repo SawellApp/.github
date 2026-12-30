@@ -1,10 +1,12 @@
 # Find your next job with Sawell
 
-Browse **15 free job lists across five countries**. Open a role to see the job description and check the employer’s requirements.
+Browse [15 free job lists across five countries](https://sawell.app/job-lists?utm_source=github&utm_medium=org&utm_campaign=org-profile&utm_content=directory). Open a role to see the job description and check the employer’s requirements.
 
 [Sawell](https://sawell.app/?utm_source=github&utm_medium=org&utm_campaign=org-profile) is an AI job agent that uses your resume to find roles and applies only to jobs you approve.
 
 [Check if a job is still open](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=org&utm_campaign=org-profile) · [iOS](https://apps.apple.com/us/app/sawell/id6466998706) · [Android](https://play.google.com/store/apps/details?id=com.love.aiapply) · [Contact us](mailto:support@sawell.app)
+
+[Why the same job appears in different cities](https://sawell.app/reports/job-locations-2026-12?utm_source=github&utm_medium=org&utm_campaign=org-profile&utm_content=research) · A study of 50,000 job ads with a downloadable data table.
 
 ## Internships and new grad jobs
 
@@ -22,15 +24,15 @@ These lists are snapshots from December 27, 2026. Follow each role’s link to c
 
 | Country and focus | Listings |
 |---|---:|
-| US · [H-1B sponsorship and employer history](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027) | 398 |
-| US · [Finance and accounting with CPA preferred or optional](https://github.com/SawellApp/US-Finance-Accounting-Positions) | 202 |
-| US · [AI model training and inference](https://github.com/SawellApp/US-AI-Model-Training-Inference-Positions) | 400 |
-| US · [Published base pay ranges](https://github.com/SawellApp/US-Base-Salary-Positions) | 281 |
-| US · [AI sales, marketing and customer success](https://github.com/SawellApp/US-AI-Sales-Marketing-Positions) | 220 |
-| US · [Clinical review and case management](https://github.com/SawellApp/US-Clinical-Review-Case-Management-Positions) | 314 |
-| Canada · [Remote jobs by province](https://github.com/SawellApp/CA-Remote-Positions) | 372 |
-| Australia · [Casual jobs and shifts](https://github.com/SawellApp/AU-Casual-Shift-Positions) | 400 |
-| 🇪🇪 Estonia · [Estonia-Open-Positions](https://github.com/SawellApp/Estonia-Open-Positions) | 94 |
+| US · [H-1B sponsorship and employer history](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027) | 391 |
+| US · [Finance and accounting with CPA preferred or optional](https://github.com/SawellApp/US-Finance-Accounting-Positions) | 195 |
+| US · [AI model training and inference](https://github.com/SawellApp/US-AI-Model-Training-Inference-Positions) | 390 |
+| US · [Published base pay ranges](https://github.com/SawellApp/US-Base-Salary-Positions) | 238 |
+| US · [AI sales, marketing and customer success](https://github.com/SawellApp/US-AI-Sales-Marketing-Positions) | 211 |
+| US · [Clinical review and case management](https://github.com/SawellApp/US-Clinical-Review-Case-Management-Positions) | 313 |
+| Canada · [Remote jobs by province](https://github.com/SawellApp/CA-Remote-Positions) | 350 |
+| Australia · [Casual jobs and shifts](https://github.com/SawellApp/AU-Casual-Shift-Positions) | 378 |
+| 🇪🇪 Estonia · [Estonia-Open-Positions](https://github.com/SawellApp/Estonia-Open-Positions) | 87 |
 
 ---
 
