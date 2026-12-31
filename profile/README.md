@@ -8,6 +8,8 @@ Browse [15 free job lists across five countries](https://sawell.app/job-lists?ut
 
 [Why the same job appears in different cities](https://sawell.app/reports/job-locations-2026-12?utm_source=github&utm_medium=org&utm_campaign=org-profile&utm_content=research) · A study of 50,000 job ads with a downloadable data table.
 
+> 🔌 **Want more real-time jobs?** Connect the Sawell MCP server to search live openings from Claude, ChatGPT or another AI assistant. **[Setup guide →](https://github.com/SawellApp/.github/blob/main/MCP.md)** · Sawell membership required
+
 ## Internships and new grad jobs
 
 These six lists refresh daily. Each internship repository also links to placements outside summer 2027 when space allows.
